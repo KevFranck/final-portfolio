@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type MouseEvent, useState } from "react";
+import { useEffect, type MouseEvent, useRef, useState } from "react";
 import { LinkButton } from "@/components/link-button";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { profile, type Locale, type NavItem } from "@/data/portfolio";
@@ -25,6 +25,7 @@ export function SiteHeader({
   showContactAction = true,
 }: SiteHeaderProps) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const closeMenuOnDesktop = () => {
@@ -52,6 +53,7 @@ export function SiteHeader({
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setIsMobileMenuOpen(false);
+        menuButtonRef.current?.focus();
       }
     };
 
@@ -113,7 +115,7 @@ export function SiteHeader({
           </span>
         </a>
 
-        <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
+        <nav aria-label={currentLocale === "fr" ? "Navigation principale" : "Primary navigation"} className="hidden items-center gap-4 lg:flex xl:gap-7">
           {navigation.map((item) => (
             <a
               key={item.href}
@@ -139,6 +141,7 @@ export function SiteHeader({
             </LinkButton>
           ) : null}
           <button
+            ref={menuButtonRef}
             type="button"
             aria-label={mobileSectionNavLabel}
             aria-expanded={isMobileMenuOpen}
@@ -172,8 +175,9 @@ export function SiteHeader({
 
       <div
         id="mobile-menu"
+        inert={!isMobileMenuOpen}
         aria-hidden={!isMobileMenuOpen}
-        className={`fixed inset-x-4 top-[4.9rem] z-50 origin-top rounded-[1.8rem] border border-white/[0.08] bg-slate-950/[0.96] p-4 shadow-[0_28px_90px_rgba(2,6,23,0.45)] backdrop-blur-xl transition duration-300 ease-out lg:hidden ${
+        className={`fixed inset-x-4 top-[4.9rem] z-50 max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain origin-top rounded-[1.8rem] border border-white/[0.08] bg-slate-950/[0.96] p-4 shadow-[0_28px_90px_rgba(2,6,23,0.45)] backdrop-blur-xl transition duration-300 ease-out lg:hidden ${
           isMobileMenuOpen
             ? "pointer-events-auto translate-y-0 scale-100 opacity-100"
             : "pointer-events-none -translate-y-2 scale-[0.98] opacity-0"

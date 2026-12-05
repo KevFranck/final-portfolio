@@ -24,11 +24,14 @@ export function LanguageSwitcher({
             <Link
               key={locale}
               href={href}
-              className={`rounded-full px-3 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition ${
+              className={`inline-flex min-h-11 items-center justify-center rounded-full px-3 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition ${
                 isActive
                   ? "bg-sky-300 text-slate-950"
                   : "text-slate-300 hover:text-white"
               }`}
+              lang={locale}
+              hrefLang={locale}
+              aria-label={locale === "fr" ? "Français" : "English"}
               aria-current={isActive ? "page" : undefined}
             >
               {locale}

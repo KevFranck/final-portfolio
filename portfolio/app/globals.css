@@ -129,3 +129,10 @@ section[id] {
     scroll-behavior: auto !important;
   }
 }
+
+/* Preserve keyboard visibility and reduce motion on touch-only devices. */
+@media (hover: none) {
+  .subtle-hover:hover {
+    transform: none;
+  }
+}
