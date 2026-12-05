@@ -1,12 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { siteConfig } from "@/data/portfolio";
+import { getPortfolioContent, siteConfig } from "@/data/portfolio";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl!),
-  title: "Kevin Owona | Full-Stack Web Developer",
-  description:
-    "Full-Stack Web Developer based in Ottawa specializing in React, Django, FastAPI, Python and PostgreSQL, with experience building production web applications and API-driven automation.",
+  title: getPortfolioContent(siteConfig.defaultLocale).metadata.title,
+  description: getPortfolioContent(siteConfig.defaultLocale).metadata.description,
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },

@@ -66,14 +66,14 @@ export default function OpenGraphImage() {
           <div style={{ display: "flex", flexDirection: "column", gap: "24px", maxWidth: 920 }}>
             <div
               style={{
-                fontSize: 72,
+                fontSize: 62,
                 lineHeight: 1,
                 letterSpacing: "-0.05em",
                 fontWeight: 700,
                 color: "#ffffff",
               }}
             >
-              Full-Stack Web Developer
+              IT Infrastructure, Systems & Cloud
             </div>
             <div
               style={{
@@ -82,8 +82,7 @@ export default function OpenGraphImage() {
                 color: "#cbd5e1",
               }}
             >
-              React, Django, FastAPI, Python, and PostgreSQL — building useful web applications
-              and API-driven automation.
+              Systems, networking, virtualization and Azure — backed by software development experience.
             </div>
           </div>
 
@@ -94,7 +93,7 @@ export default function OpenGraphImage() {
               flexWrap: "wrap",
             }}
           >
-            {["React", "Django", "FastAPI", "Python", "PostgreSQL"].map(
+            {["Linux", "Windows Server", "Cisco", "Proxmox VE", "Azure"].map(
               (item) => (
                 <div
                   key={item}

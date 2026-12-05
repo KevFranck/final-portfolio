@@ -136,6 +136,7 @@ export type PortfolioContent = {
     description: string;
     panelText: string;
     educationLabel: string;
+    education: string;
     locationLabel: string;
   };
   expertise: {
@@ -221,69 +222,12 @@ export const contactLinks = {
   website: "",
 };
 
-const skillCategoriesEn: SkillCategory[] = [
-  {
-    title: "Frontend",
-    description: "Accessible, maintainable interfaces for real application workflows.",
-    items: ["React", "JavaScript", "TypeScript", "HTML5", "CSS3"],
-  },
-  {
-    title: "Backend",
-    description: "Application logic, data flows, and APIs that support operational needs.",
-    items: ["Python", "Django", "FastAPI", "REST APIs"],
-  },
-  {
-    title: "Database",
-    description: "Relational data modeling and application integration.",
-    items: ["PostgreSQL"],
-  },
-  {
-    title: "API & Automation",
-    description: "Connecting applications and business workflows through reliable integrations.",
-    items: ["n8n", "Webhooks", "OAuth2", "API Integration", "WhatsApp Integration"],
-  },
-  {
-    title: "Tools & Deployment",
-    description: "Tools used to ship, operate, and support web applications.",
-    items: ["Git", "GitHub", "Postman", "Docker", "Linux", "Ubuntu Server", "Nginx", "AWS"],
-  },
-];
-
-const skillCategoriesFr: SkillCategory[] = [
-  {
-    title: "Frontend",
-    description: "Interfaces accessibles et maintenables pour de vrais workflows applicatifs.",
-    items: ["React", "JavaScript", "TypeScript", "HTML5", "CSS3"],
-  },
-  {
-    title: "Backend",
-    description: "Logique applicative, flux de donnees et APIs adaptes a des besoins reels.",
-    items: ["Python", "Django", "FastAPI", "APIs REST"],
-  },
-  {
-    title: "Base de donnees",
-    description: "Modelisation de donnees relationnelles et integration applicative.",
-    items: ["PostgreSQL"],
-  },
-  {
-    title: "API & Automatisation",
-    description: "Connexion d'applications et de processus metier par des integrations fiables.",
-    items: ["n8n", "Webhooks", "OAuth2", "Integration API", "Integration WhatsApp"],
-  },
-  {
-    title: "Outils & Deploiement",
-    description: "Outils utilises pour livrer, exploiter et soutenir des applications web.",
-    items: ["Git", "GitHub", "Postman", "Docker", "Linux", "Ubuntu Server", "Nginx", "AWS"],
-  },
-];
-
 const portfolioContent: Record<Locale, PortfolioContent> = {
   en: {
     metadata: {
-      title: "Kevin Owona | Full-Stack Web Developer",
-      description:
-        "Full-Stack Web Developer based in Ottawa specializing in React, Django, FastAPI, Python and PostgreSQL, with experience building production web applications and API-driven automation.",
-      locale: "en_CA",
+      "title": "Kevin Owona | IT Infrastructure, Systems & Cloud",
+      "description": "Ottawa-based networking student and Azure Fundamentals certified IT professional with hands-on systems, networking, virtualization and cloud labs, plus software development experience.",
+      "locale": "en_CA"
     },
     ui: {
       skipToContent: "Skip to content",
@@ -303,9 +247,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       projectPrefix: "Project",
       repository: "Repository",
       viewRepository: "View Repository",
-      expandableSection: "Expandable Section",
+      expandableSection: "Lab documentation",
       placeholderNotice:
-        "Resume available on request. Add the deployed site URL in the portfolio data file when it is available.",
+        "Resume available on request.",
       viewCredential: "View credential",
       credentialIdLabel: "Credential ID",
       certificationNumberLabel: "Certification Number",
@@ -317,108 +261,251 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       { href: "#projects", label: "Projects" },
       { href: "#experience", label: "Experience" },
       { href: "#certifications", label: "Certifications" },
+      { href: "#github", label: "GitHub & Labs" },
       { href: "#contact", label: "Contact" },
     ],
     header: {
-      summary: "Full-Stack Web Developer",
+      summary: "IT Infrastructure, Systems & Cloud",
       projectsLabel: "Projects",
       contactLabel: "Let's Talk",
     },
     hero: {
-      availability: "Open to recruiter conversations and technical opportunities",
-      headline: "Full-Stack Web Developer",
-      professionalLine: "React • Django • FastAPI • Python • PostgreSQL",
-      summary:
-        "I design and build complete web applications, from the user interface to the backend and database, with particular attention to business needs, APIs, and deployment.",
-      primaryCta: "View Projects",
-      secondaryCta: "Contact Me",
-      resumeAvailable: "Download Resume",
-      resumeUnavailable: "Resume on Request",
-      quickScanPitch:
-        "Web development first, with API integration, automation, and deployment experience that supports complete delivery.",
-      quickFacts: [
+      "availability": "Open to junior IT roles, co-op and technical opportunities",
+      "headline": "IT Infrastructure, Systems & Cloud",
+      "professionalLine": "Linux • Windows Server • Networking • Azure",
+      "summary": "I build and troubleshoot IT environments across Linux, Windows Server, networking and cloud. I am studying Computer Systems Technician – Networking at Algonquin College and bring practical experience delivering software and automation for real organizations.",
+      "primaryCta": "View Projects",
+      "secondaryCta": "Contact Me",
+      "resumeAvailable": "Download Resume",
+      "resumeUnavailable": "Resume on Request",
+      "quickScanPitch": "Hands-on infrastructure labs backed by a telecommunications master's degree, current networking studies and real application delivery experience.",
+      "quickFacts": [
         {
-          label: "Positioning",
-          value: "Full-Stack Web Developer",
+          "label": "Current studies",
+          "value": "Algonquin College — Computer Systems Technician – Networking (Co-op)"
         },
         {
-          label: "Current Strength",
-          value: "React, Django, FastAPI, Python, and PostgreSQL.",
+          "label": "Technical focus",
+          "value": "Linux, Windows Server, networking and virtualization"
         },
         {
-          label: "Certified",
-          value: "Microsoft Azure Fundamentals (AZ-900).",
+          "label": "Certified",
+          "value": "Microsoft Azure Fundamentals (AZ-900)"
         },
         {
-          label: "Education",
-          value: profile.education,
-        },
+          "label": "Location",
+          "value": "Ottawa, Canada"
+        }
       ],
-      tags: [
-        "React",
-        "Django",
-        "FastAPI",
-        "Python",
-        "PostgreSQL",
-        "API Integration • Automation • Deployment",
+      "tags": [
+        "RHEL",
+        "Windows Server",
+        "Cisco",
+        "Proxmox VE",
+        "Azure",
+        "PowerShell",
+        "Python"
       ],
-      targetRoles: [
-        "Full-Stack Web Developer",
-        "React Developer",
-        "Python Developer",
+      "targetRoles": [
+        "Junior Systems Administrator",
+        "Network Support Technician",
+        "IT Support Technician",
+        "Junior Cloud / Infrastructure Administrator",
+        "Co-op / Internship"
       ],
-      pillars: [
+      "pillars": [
         {
-          title: "Full-Stack Web Development",
-          description:
-            "Complete applications from responsive interfaces to backend logic and data.",
+          "title": "Systems administration",
+          "description": "Linux and Windows Server labs: accounts, permissions, services and secure access."
         },
         {
-          title: "APIs & Backend",
-          description:
-            "Django, FastAPI, REST APIs, and PostgreSQL for reliable application foundations.",
+          "title": "Networking & virtualization",
+          "description": "Cisco networking, TCP/IP, troubleshooting and Proxmox virtual environments."
         },
         {
-          title: "Automation & Integration",
-          description:
-            "Webhooks, n8n, and external APIs that connect applications to operations.",
+          "title": "Cloud & automation",
+          "description": "Azure administration learning, scripting, infrastructure as code and automation."
         },
         {
-          title: "Deployment",
-          description:
-            "Practical tooling for deploying and operating web applications.",
-        },
+          "title": "Software delivery",
+          "description": "React, Django, FastAPI and PostgreSQL experience complements infrastructure skills."
+        }
       ],
-      fitSummary:
-        "Teams building useful web applications that need thoughtful frontend, backend, database, and API work.",
-      focusSummary:
-        "Building practical web applications and integrations that solve operational needs.",
+      "fitSummary": "IT teams supporting reliable systems, networks, users and hybrid infrastructure.",
+      "focusSummary": "Building documented infrastructure labs while preparing for RHCSA and AZ-104."
     },
     about: {
-      eyebrow: "About",
-      title: "Full-stack web development grounded in real operational needs.",
-      description:
-        "A Full-Stack Web Developer based in Ottawa, I build applications that solve real operational needs. My work primarily uses React, Django, FastAPI, Python, and PostgreSQL.",
-      panelText:
-        "My experience spans requirements analysis, backend design, REST APIs, databases, administrative interfaces, authentication, deployment, and external-service integration. I also use n8n, webhooks, and APIs to connect applications to automated business processes.",
-      educationLabel: "Education",
-      locationLabel: "Location",
+      "eyebrow": "About",
+      "title": "From telecommunications and software delivery to hands-on IT infrastructure.",
+      "description": "I build and troubleshoot IT environments across Linux, Windows Server, networking and cloud. I am studying Computer Systems Technician – Networking at Algonquin College and bring practical experience delivering software and automation for real organizations.",
+      "panelText": "My background includes a master's degree in telecommunications and networking, current college studies in Canada, IT support volunteering, and production application delivery. I use my homelab to practice server administration, network troubleshooting, secure remote access, virtualization and cloud integration.",
+      "educationLabel": "Education",
+      "education": "Computer Systems Technician – Networking (Co-op), Algonquin College — in progress since September 2026; Master's degree in Telecommunications and Networking (2021).",
+      "locationLabel": "Location"
     },
     expertise: {
-      eyebrow: "Expertise",
-      title: "A focused full-stack skill set, from interface to deployment.",
-      description:
-        "Web development is the core focus. API integration, automation, and deployment complement the applications I build.",
-      categories: skillCategoriesEn,
+      "eyebrow": "Expertise",
+      "title": "Practical skills across systems, networks and cloud.",
+      "description": "Skills are grounded in coursework, personal labs and project experience; advanced cloud and Linux topics are being developed through certification-aligned labs.",
+      "categories": [
+        {
+          "title": "Systems administration",
+          "description": "Windows and Linux administration practice.",
+          "items": [
+            "Windows Server",
+            "Active Directory (labs)",
+            "Windows 11",
+            "RHEL",
+            "Ubuntu",
+            "SSH",
+            "systemd",
+            "Permissions"
+          ]
+        },
+        {
+          "title": "Networking",
+          "description": "Network configuration and troubleshooting.",
+          "items": [
+            "TCP/IP",
+            "Subnetting",
+            "VLANs",
+            "Cisco IOS",
+            "Routing & switching",
+            "DNS",
+            "DHCP",
+            "Wireshark"
+          ]
+        },
+        {
+          "title": "Virtualization & security",
+          "description": "Hands-on homelab and secure access.",
+          "items": [
+            "Proxmox VE",
+            "VMware",
+            "Virtual machines",
+            "Snapshots",
+            "Tailscale",
+            "SELinux",
+            "firewalld"
+          ]
+        },
+        {
+          "title": "Cloud & infrastructure as code",
+          "description": "Foundational certification and ongoing cloud labs.",
+          "items": [
+            "Azure",
+            "AWS",
+            "Microsoft Entra ID (learning)",
+            "Terraform (labs)",
+            "Azure CLI (learning)"
+          ]
+        },
+        {
+          "title": "Automation & operations",
+          "description": "Scripts and tools used in labs and applications.",
+          "items": [
+            "PowerShell",
+            "Bash",
+            "Python",
+            "Git",
+            "GitHub",
+            "Docker",
+            "n8n"
+          ]
+        },
+        {
+          "title": "Software development",
+          "description": "Experience delivering real applications and integrations.",
+          "items": [
+            "React",
+            "Next.js",
+            "Django",
+            "FastAPI",
+            "PostgreSQL",
+            "REST APIs"
+          ]
+        }
+      ]
     },
     projects: {
       eyebrow: "Selected Projects",
-      title: "Recent projects built for real organizations and operational needs.",
+      title: "Infrastructure labs and real-world technical projects.",
       description:
-        "A selection of full-stack web applications first, followed by an API-driven automation workflow.",
+        "Current infrastructure labs come first, followed by applications and automation delivered for organizations.",
       note:
-        "Private work is described with confirmed technologies and delivery context only.",
+        "Lab projects are explicitly marked in progress. Planned architecture is not presented as deployed production infrastructure.",
       items: [
+        {
+          "title": "Hybrid Enterprise Infrastructure",
+          "eyebrow": "Personal homelab • In progress",
+          "summary": "Enterprise-style lab combining Proxmox, Windows Server, RHEL and Azure in a fictional small-company scenario.",
+          "problem": "Practice managing local infrastructure and progressively integrating cloud services.",
+          "outcome": "Proxmox-based environment and project documentation; hybrid identity, secure connectivity, monitoring and backup are progressive objectives.",
+          "stack": [
+            "Proxmox VE",
+            "Windows Server",
+            "RHEL",
+            "Azure"
+          ],
+          "highlights": [
+            "Virtualized Windows and Linux environment.",
+            "Target architecture includes hybrid identity, networking, monitoring and automation."
+          ],
+          "links": [
+            {
+              "label": "View GitHub repository",
+              "href": "https://github.com/KevFranck/hybrid-enterprise-infrastructure"
+            }
+          ]
+        },
+        {
+          "title": "Secure Enterprise Linux Infrastructure",
+          "eyebrow": "RHCSA-aligned lab • In progress",
+          "summary": "Two RHEL 10 virtual servers with a focus on Linux administration and security.",
+          "problem": "Build repeatable, secure Linux server configurations.",
+          "outcome": "Initial setup validated: static addressing, administrator accounts, SSH key authentication, SELinux, firewalld and reference snapshots.",
+          "stack": [
+            "RHEL 10",
+            "Proxmox VE",
+            "OpenSSH",
+            "SELinux",
+            "firewalld"
+          ],
+          "highlights": [
+            "Documented server setup and initial troubleshooting.",
+            "LVM, systemd, Bash, backup and Podman are progressive learning objectives."
+          ],
+          "links": [
+            {
+              "label": "View GitHub repository",
+              "href": "https://github.com/KevFranck/secure-enterprise-linux-infrastructure"
+            }
+          ]
+        },
+        {
+          "title": "Hybrid Azure Enterprise Infrastructure",
+          "eyebrow": "AZ-104-aligned lab • In progress",
+          "summary": "Cost-conscious learning project connecting a local infrastructure design with Azure.",
+          "problem": "Practice Azure identity, governance, compute, networking, storage and monitoring.",
+          "outcome": "Architecture and roadmap documented; Azure resources will be implemented and validated progressively.",
+          "stack": [
+            "Azure",
+            "Entra ID",
+            "RBAC",
+            "Virtual Networks",
+            "Proxmox VE"
+          ],
+          "highlights": [
+            "Target architecture and cost-management strategy documented.",
+            "Azure prerequisites underway; identity, networking, compute and backup are planned."
+          ],
+          "links": [
+            {
+              "label": "View GitHub repository",
+              "href": "https://github.com/KevFranck/azure-hybrid-enterprise-infrastructure"
+            }
+          ]
+        },
         {
           title: "CESOC — Print Management System",
           eyebrow: "Full-Stack / Volunteer Developer • May 2026 – July 2026",
@@ -490,8 +577,8 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
           links: [{ label: "Client Project" }],
         },
       ],
-      otherTitle: "Other Projects",
-      otherDescription: "Additional work that complements the primary full-stack portfolio.",
+      otherTitle: "Other projects",
+      otherDescription: "Additional application and automation experience.",
       otherItems: [
         {
           title: "Light Web Solutions Website + AI Assistant",
@@ -506,19 +593,17 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       ],
     },
     hiringCta: {
-      eyebrow: "Current Fit",
-      title:
-        "Looking for someone who can bridge application delivery, API work, and automation-minded execution.",
-      description:
-        "I am especially aligned with junior-to-associate opportunities where versatility, clarity, and practical systems thinking matter.",
-      primaryCta: "Start a Conversation",
-      secondaryCta: "Review Experience",
+      "eyebrow": "Current Fit",
+      "title": "Bring practical systems thinking and software delivery experience to your IT team.",
+      "description": "I am targeting junior systems, network, infrastructure, cloud and IT support roles, including co-op opportunities.",
+      "primaryCta": "Start a Conversation",
+      "secondaryCta": "Review Experience"
     },
     experience: {
       eyebrow: "Experience",
-      title: "Recent full-stack development experience.",
+      title: "IT support and technical delivery experience.",
       description:
-        "Technical roles most relevant to full-stack web development.",
+        "Selected work and volunteer experience, alongside practical college and homelab training.",
       items: [
         {
           role: "Full-Stack Developer",
@@ -533,12 +618,11 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
           ],
         },
         {
-          role: "Volunteer Developer",
+          role: "IT Support / Technical Volunteer",
           company: "CESOC",
           location: "Ottawa, Canada",
           period: "May 2026 – July 2026",
-          summary:
-            "Developed an internal print-management system deployed for CESOC use.",
+          summary: "Volunteer IT support experience and an internal print-management solution.",
           highlights: [
             "React, FastAPI, Python, and PostgreSQL.",
             "Quota rules, administration, and usage tracking.",
@@ -560,9 +644,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     },
     certifications: {
       eyebrow: "Certifications",
-      title: "Certification",
+      title: "Certifications and professional development",
       description:
-        "A verified cloud fundamentals credential that complements the web-development focus.",
+        "AZ-900 is earned. RHCSA and AZ-104 are currently in preparation, not yet certified.",
       items: [
         {
           name: "Microsoft Certified: Azure Fundamentals (AZ-900)",
@@ -572,16 +656,26 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
           credentialId: "B70F9DEDE1BE1A35",
           certificationNumber: "EB51DB-Q4B342",
         },
+        {
+          "name": "Red Hat Certified System Administrator (RHCSA / EX200)",
+          "status": "In preparation",
+          "detail": "Hands-on RHEL 10 administration and security lab."
+        },
+        {
+          "name": "Microsoft Certified: Azure Administrator Associate (AZ-104)",
+          "status": "In preparation",
+          "detail": "Hands-on hybrid Azure infrastructure learning project."
+        },
       ],
     },
     github: {
       eyebrow: "GitHub & Labs",
       title:
-        "Hands-on technical practice that reinforces infrastructure and cloud capability.",
+        "Technical repositories and documented practice.",
       description:
-        "This section is intentionally extensible, so future repositories and labs can be added without reworking the page structure.",
+        "Explore public project documentation, implementation notes and infrastructure-as-code practice.",
       expandableText:
-        "Add future repositories here for backend APIs, deployment experiments, cloud labs, or automation prototypes without changing the overall design.",
+        "The featured infrastructure projects link to their public repositories. Documentation records progress, validation and troubleshooting as the labs evolve.",
       items: [
         {
           title: "Terraform AWS Learning Repository",
@@ -593,22 +687,21 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       ],
     },
     contact: {
-      eyebrow: "Contact",
-      title: "Let's Build Something Useful",
-      description:
-        "If you are hiring a Full-Stack Web Developer to build useful applications, APIs, and integrations, I would be glad to connect.",
-      detailCards: [
-        "Full-stack web development: interface, backend, database, and deployment.",
-        "API integration and automation experience for operational workflows.",
+      "eyebrow": "Contact",
+      "title": "Let's discuss your IT infrastructure needs",
+      "description": "I am open to junior IT support, systems, networking, cloud and infrastructure opportunities, including co-op positions.",
+      "detailCards": [
+        "Systems, networking and virtualization practice supported by current college studies.",
+        "Software development and automation experience for real operational needs."
       ],
-      phoneLabel: "Phone",
-      emailLabel: "Email",
-      linkedinLabel: "LinkedIn",
-      githubLabel: "GitHub",
-      phoneCta: "Call",
-      emailCta: "Email Me",
-      linkedinCta: "LinkedIn",
-      githubCta: "GitHub",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "linkedinLabel": "LinkedIn",
+      "githubLabel": "GitHub",
+      "phoneCta": "Call",
+      "emailCta": "Email Me",
+      "linkedinCta": "LinkedIn",
+      "githubCta": "GitHub"
     },
     footer: {
       builtWith: "Built with Next.js, TypeScript, and a reusable App Router structure.",
@@ -616,10 +709,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
   },
   fr: {
     metadata: {
-      title: "Kevin Owona | Developpeur Web Full-Stack",
-      description:
-        "Developpeur Web Full-Stack base a Ottawa, specialise en React, Django, FastAPI, Python et PostgreSQL, avec une experience d'applications web en production et d'automatisation pilotee par API.",
-      locale: "fr_CA",
+      "title": "Kevin Owona | Systèmes, réseaux & cloud",
+      "description": "Étudiant en réseautique à Ottawa, certifié Azure Fundamentals, avec une pratique des systèmes, réseaux, de la virtualisation et du cloud ainsi qu'une expérience en développement logiciel.",
+      "locale": "fr_CA"
     },
     ui: {
       skipToContent: "Aller au contenu",
@@ -639,9 +731,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       projectPrefix: "Projet",
       repository: "Depot",
       viewRepository: "Voir le depot",
-      expandableSection: "Section extensible",
+      expandableSection: "Documentation des laboratoires",
       placeholderNotice:
-        "CV disponible sur demande. Ajoutez l'URL du site deploye dans le fichier de donnees lorsqu'elle sera disponible.",
+        "CV disponible sur demande.",
       viewCredential: "Voir le certificat",
       credentialIdLabel: "ID du certificat",
       certificationNumberLabel: "Numero de certification",
@@ -653,108 +745,251 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       { href: "#projects", label: "Projets" },
       { href: "#experience", label: "Experience" },
       { href: "#certifications", label: "Certifications" },
+      { href: "#github", label: "GitHub & Labs" },
       { href: "#contact", label: "Contact" },
     ],
     header: {
-      summary: "Developpeur Web Full-Stack",
+      summary: "Systèmes, réseaux & cloud",
       projectsLabel: "Projets",
       contactLabel: "Echanger",
     },
     hero: {
-      availability: "Ouvert aux echanges avec recruteurs et opportunites techniques",
-      headline: "Developpeur Web Full-Stack",
-      professionalLine: "React • Django • FastAPI • Python • PostgreSQL",
-      summary:
-        "Je conçois et developpe des applications web completes, de l'interface utilisateur au backend et a la base de donnees, avec une attention particuliere aux besoins metier, aux APIs et au deploiement.",
-      primaryCta: "Voir les projets",
-      secondaryCta: "Me contacter",
-      resumeAvailable: "Telecharger le CV",
-      resumeUnavailable: "CV disponible sur demande",
-      quickScanPitch:
-        "Le developpement web est mon axe principal, complete par l'integration d'API, l'automatisation et le deploiement.",
-      quickFacts: [
+      "availability": "Ouvert aux postes TI juniors, stages coop et opportunités techniques",
+      "headline": "Systèmes, réseaux & cloud",
+      "professionalLine": "Linux • Windows Server • Réseaux • Azure",
+      "summary": "Je configure et dépanne des environnements informatiques Linux, Windows Server, réseaux et cloud. Je poursuis le programme Computer Systems Technician – Networking au Collège Algonquin et j'apporte une expérience concrète en développement logiciel et automatisation pour des organisations.",
+      "primaryCta": "Voir les projets",
+      "secondaryCta": "Me contacter",
+      "resumeAvailable": "Télécharger le CV",
+      "resumeUnavailable": "CV disponible sur demande",
+      "quickScanPitch": "Des laboratoires d'infrastructure concrets, une maîtrise en télécommunications, des études en réseautique et une expérience de livraison applicative.",
+      "quickFacts": [
         {
-          label: "Positionnement",
-          value: "Developpeur Web Full-Stack",
+          "label": "Études actuelles",
+          "value": "Collège Algonquin — Computer Systems Technician – Networking (Co-op)"
         },
         {
-          label: "Force actuelle",
-          value: "React, Django, FastAPI, Python et PostgreSQL.",
+          "label": "Axes techniques",
+          "value": "Linux, Windows Server, réseaux et virtualisation"
         },
         {
-          label: "Certification",
-          value: "Microsoft Azure Fundamentals (AZ-900).",
+          "label": "Certification",
+          "value": "Microsoft Azure Fundamentals (AZ-900)"
         },
         {
-          label: "Formation",
-          value: profile.education,
-        },
+          "label": "Localisation",
+          "value": "Ottawa, Canada"
+        }
       ],
-      tags: [
-        "React",
-        "Django",
-        "FastAPI",
-        "Python",
-        "PostgreSQL",
-        "Integration API • Automatisation • Deploiement",
+      "tags": [
+        "RHEL",
+        "Windows Server",
+        "Cisco",
+        "Proxmox VE",
+        "Azure",
+        "PowerShell",
+        "Python"
       ],
-      targetRoles: [
-        "Developpeur Web Full-Stack",
-        "Developpeur React",
-        "Developpeur Python",
+      "targetRoles": [
+        "Administrateur systèmes junior",
+        "Technicien réseaux",
+        "Technicien support TI",
+        "Administrateur infrastructure / cloud junior",
+        "Stage coop"
       ],
-      pillars: [
+      "pillars": [
         {
-          title: "Developpement Web Full-Stack",
-          description:
-            "Applications completes, de l'interface responsive a la logique backend et aux donnees.",
+          "title": "Administration systèmes",
+          "description": "Laboratoires Linux et Windows Server : comptes, permissions, services et accès sécurisés."
         },
         {
-          title: "APIs & Backend",
-          description:
-            "Django, FastAPI, APIs REST et PostgreSQL pour des fondations applicatives fiables.",
+          "title": "Réseaux et virtualisation",
+          "description": "Réseaux Cisco, TCP/IP, dépannage et environnements virtualisés Proxmox."
         },
         {
-          title: "Automatisation & Integration",
-          description:
-            "Webhooks, n8n et APIs externes pour relier les applications aux operations.",
+          "title": "Cloud et automatisation",
+          "description": "Apprentissage Azure, scripts, infrastructure as code et automatisation."
         },
         {
-          title: "Deploiement",
-          description:
-            "Outils pratiques pour deployer et exploiter des applications web.",
-        },
+          "title": "Développement logiciel",
+          "description": "L'expérience React, Django, FastAPI et PostgreSQL complète les compétences infrastructure."
+        }
       ],
-      fitSummary:
-        "Equipes qui construisent des applications web utiles et ont besoin de frontend, backend, base de donnees et APIs.",
-      focusSummary:
-        "Construire des applications web et integrations pratiques qui repondent a des besoins operationnels.",
+      "fitSummary": "Équipes TI chargées de maintenir les systèmes, les réseaux, le support utilisateur et les infrastructures hybrides.",
+      "focusSummary": "Construire et documenter des laboratoires d'infrastructure tout en préparant RHCSA et AZ-104."
     },
     about: {
-      eyebrow: "A propos",
-      title: "Le developpement web full-stack au service de besoins operationnels reels.",
-      description:
-        "Developpeur Web Full-Stack base a Ottawa, je conçois des applications pour resoudre des besoins operationnels reels, principalement avec React, Django, FastAPI, Python et PostgreSQL.",
-      panelText:
-        "Mon experience couvre l'analyse des besoins, le backend, les APIs REST, les bases de donnees, les interfaces administratives, l'authentification, le deploiement et l'integration de services externes. n8n, les webhooks et les APIs me permettent aussi de connecter les applications aux processus metier automatises.",
-      educationLabel: "Formation",
-      locationLabel: "Localisation",
+      "eyebrow": "À propos",
+      "title": "Des télécommunications et du développement logiciel vers l'infrastructure TI.",
+      "description": "Je configure et dépanne des environnements informatiques Linux, Windows Server, réseaux et cloud. Je poursuis le programme Computer Systems Technician – Networking au Collège Algonquin et j'apporte une expérience concrète en développement logiciel et automatisation pour des organisations.",
+      "panelText": "Mon parcours combine un master en télécommunications et réseaux, des études collégiales au Canada, du bénévolat en support TI et la livraison d'applications en production. Mon homelab me permet de pratiquer l'administration des serveurs, le dépannage réseau, les accès distants sécurisés, la virtualisation et l'intégration cloud.",
+      "educationLabel": "Formation",
+      "education": "Computer Systems Technician – Networking (Co-op), Collège Algonquin — en cours depuis septembre 2026 ; Master en télécommunications et réseaux (2021).",
+      "locationLabel": "Localisation"
     },
     expertise: {
-      eyebrow: "Expertise",
-      title: "Des competences full-stack ciblees, de l'interface au deploiement.",
-      description:
-        "Le developpement web est le coeur du profil. L'integration API, l'automatisation et le deploiement completent les applications realisees.",
-      categories: skillCategoriesFr,
+      "eyebrow": "Expertise",
+      "title": "Des compétences pratiques en systèmes, réseaux et cloud.",
+      "description": "Compétences développées par les cours, les laboratoires personnels et les projets ; les sujets avancés Linux et cloud sont approfondis dans le cadre de la préparation aux certifications.",
+      "categories": [
+        {
+          "title": "Administration systèmes",
+          "description": "Pratique de l'administration Windows et Linux.",
+          "items": [
+            "Windows Server",
+            "Active Directory (labs)",
+            "Windows 11",
+            "RHEL",
+            "Ubuntu",
+            "SSH",
+            "systemd",
+            "Permissions"
+          ]
+        },
+        {
+          "title": "Réseaux",
+          "description": "Configuration et dépannage réseau.",
+          "items": [
+            "TCP/IP",
+            "Sous-réseaux",
+            "VLAN",
+            "Cisco IOS",
+            "Routage et commutation",
+            "DNS",
+            "DHCP",
+            "Wireshark"
+          ]
+        },
+        {
+          "title": "Virtualisation et sécurité",
+          "description": "Homelab et accès sécurisés.",
+          "items": [
+            "Proxmox VE",
+            "VMware",
+            "Machines virtuelles",
+            "Snapshots",
+            "Tailscale",
+            "SELinux",
+            "firewalld"
+          ]
+        },
+        {
+          "title": "Cloud et infrastructure as code",
+          "description": "Certification fondamentale et laboratoires cloud en cours.",
+          "items": [
+            "Azure",
+            "AWS",
+            "Microsoft Entra ID (apprentissage)",
+            "Terraform (labs)",
+            "Azure CLI (apprentissage)"
+          ]
+        },
+        {
+          "title": "Automatisation et exploitation",
+          "description": "Scripts et outils utilisés en laboratoire et en développement.",
+          "items": [
+            "PowerShell",
+            "Bash",
+            "Python",
+            "Git",
+            "GitHub",
+            "Docker",
+            "n8n"
+          ]
+        },
+        {
+          "title": "Développement logiciel",
+          "description": "Expérience de livraison d'applications et d'intégrations.",
+          "items": [
+            "React",
+            "Next.js",
+            "Django",
+            "FastAPI",
+            "PostgreSQL",
+            "API REST"
+          ]
+        }
+      ]
     },
     projects: {
       eyebrow: "Projets selectionnes",
-      title: "Des realisations recentes pour des organisations et besoins operationnels reels.",
+      title: "Laboratoires d'infrastructure et réalisations techniques concrètes.",
       description:
-        "Trois applications web full-stack, suivies d'un workflow d'automatisation pilote par API.",
+        "Les laboratoires d'infrastructure actuels sont présentés en premier, suivis des applications et automatisations livrées pour des organisations.",
       note:
-        "Les projets prives sont decrits uniquement avec des technologies et un contexte de livraison confirmes.",
+        "Les laboratoires sont identifiés comme projets en cours. Les architectures cibles ne sont pas présentées comme des infrastructures de production déployées.",
       items: [
+        {
+          "title": "Infrastructure hybride d'entreprise",
+          "eyebrow": "Homelab personnel • En cours",
+          "summary": "Laboratoire associant Proxmox, Windows Server, RHEL et Azure dans un scénario de PME fictive.",
+          "problem": "Pratiquer l'administration d'une infrastructure locale et son intégration progressive au cloud.",
+          "outcome": "Environnement Proxmox et documentation du projet ; identité hybride, connectivité sécurisée, supervision et sauvegarde sont des objectifs progressifs.",
+          "stack": [
+            "Proxmox VE",
+            "Windows Server",
+            "RHEL",
+            "Azure"
+          ],
+          "highlights": [
+            "Environnement Windows et Linux virtualisé.",
+            "Architecture cible : identité hybride, réseaux, supervision et automatisation."
+          ],
+          "links": [
+            {
+              "label": "Voir le dépôt GitHub",
+              "href": "https://github.com/KevFranck/hybrid-enterprise-infrastructure"
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure Linux d'entreprise sécurisée",
+          "eyebrow": "Laboratoire RHCSA • En cours",
+          "summary": "Deux serveurs virtuels RHEL 10 dédiés à l'administration et à la sécurité Linux.",
+          "problem": "Construire des configurations Linux sécurisées et reproductibles.",
+          "outcome": "Configuration initiale validée : adressage statique, comptes administrateurs, clés SSH, SELinux, firewalld et snapshots de référence.",
+          "stack": [
+            "RHEL 10",
+            "Proxmox VE",
+            "OpenSSH",
+            "SELinux",
+            "firewalld"
+          ],
+          "highlights": [
+            "Installation et dépannage initial documentés.",
+            "LVM, systemd, Bash, sauvegarde et Podman sont des objectifs progressifs."
+          ],
+          "links": [
+            {
+              "label": "Voir le dépôt GitHub",
+              "href": "https://github.com/KevFranck/secure-enterprise-linux-infrastructure"
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure hybride Azure d'entreprise",
+          "eyebrow": "Laboratoire AZ-104 • En cours",
+          "summary": "Projet d'apprentissage à coûts maîtrisés reliant une architecture locale à Azure.",
+          "problem": "Pratiquer l'identité, la gouvernance, le calcul, les réseaux, le stockage et la supervision Azure.",
+          "outcome": "Architecture et feuille de route documentées ; les ressources Azure seront mises en œuvre et validées progressivement.",
+          "stack": [
+            "Azure",
+            "Entra ID",
+            "RBAC",
+            "Virtual Networks",
+            "Proxmox VE"
+          ],
+          "highlights": [
+            "Architecture cible et stratégie de maîtrise des coûts documentées.",
+            "Prérequis Azure en cours ; identité, réseaux, calcul et sauvegarde planifiés."
+          ],
+          "links": [
+            {
+              "label": "Voir le dépôt GitHub",
+              "href": "https://github.com/KevFranck/azure-hybrid-enterprise-infrastructure"
+            }
+          ]
+        },
         {
           title: "CESOC — Systeme de gestion des impressions",
           eyebrow: "Developpeur Full-Stack benevole • Mai 2026 – Juillet 2026",
@@ -820,7 +1055,7 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
         },
       ],
       otherTitle: "Autres projets",
-      otherDescription: "Des realisations complementaires au portfolio web full-stack principal.",
+      otherDescription: "Expérience complémentaire en développement et automatisation.",
       otherItems: [
         {
           title: "Site Light Web Solutions + assistant IA",
@@ -835,19 +1070,17 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       ],
     },
     hiringCta: {
-      eyebrow: "Positionnement actuel",
-      title:
-        "A l'aise sur les environnements ou il faut relier delivery applicatif, APIs et execution orientee automatisation.",
-      description:
-        "Je cible particulierement les opportunites junior a intermediaires ou la polyvalence, la clarte et la logique systeme ont de la valeur.",
-      primaryCta: "Demarrer un echange",
-      secondaryCta: "Voir l'experience",
+      "eyebrow": "Positionnement actuel",
+      "title": "Une approche pratique des systèmes et une expérience de livraison logicielle pour votre équipe TI.",
+      "description": "Je cible les postes juniors en systèmes, réseaux, infrastructure, cloud et support TI, ainsi que les stages coop.",
+      "primaryCta": "Démarrer un échange",
+      "secondaryCta": "Voir l'expérience"
     },
     experience: {
       eyebrow: "Experience",
-      title: "Experience recente en developpement full-stack.",
+      title: "Expérience en support TI et réalisation de projets techniques.",
       description:
-        "Les roles techniques les plus pertinents pour le developpement web full-stack.",
+        "Expériences professionnelles et bénévoles, complétées par les études et les laboratoires personnels.",
       items: [
         {
           role: "Developpeur Full-Stack",
@@ -862,12 +1095,11 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
           ],
         },
         {
-          role: "Developpeur benevole",
+          role: "Bénévole en support TI",
           company: "CESOC",
           location: "Ottawa, Canada",
           period: "Mai 2026 – Juillet 2026",
-          summary:
-            "Developpement d'un systeme interne de gestion des impressions deploye au CESOC.",
+          summary: "Expérience bénévole en support TI et réalisation d'une solution interne de gestion des impressions.",
           highlights: [
             "React, FastAPI, Python et PostgreSQL.",
             "Regles de quotas, administration et suivi d'utilisation.",
@@ -889,9 +1121,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     },
     certifications: {
       eyebrow: "Certifications",
-      title: "Certification",
+      title: "Certifications et perfectionnement professionnel",
       description:
-        "Une certification cloud fondamentale verifiee qui complete le positionnement web.",
+        "AZ-900 est obtenue. RHCSA et AZ-104 sont en préparation et ne sont pas encore obtenues.",
       items: [
         {
           name: "Microsoft Certified: Azure Fundamentals (AZ-900)",
@@ -901,16 +1133,26 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
           credentialId: "B70F9DEDE1BE1A35",
           certificationNumber: "EB51DB-Q4B342",
         },
+        {
+          "name": "Red Hat Certified System Administrator (RHCSA / EX200)",
+          "status": "En préparation",
+          "detail": "Laboratoire d'administration et de sécurisation RHEL 10."
+        },
+        {
+          "name": "Microsoft Certified: Azure Administrator Associate (AZ-104)",
+          "status": "En préparation",
+          "detail": "Projet pratique d'infrastructure hybride Azure."
+        },
       ],
     },
     github: {
       eyebrow: "GitHub & Labs",
       title:
-        "Une pratique technique concrete qui renforce les competences infrastructure et cloud.",
+        "Dépôts techniques et pratique documentée.",
       description:
-        "Cette section reste extensible pour ajouter de futurs depots et laboratoires sans revoir toute la structure.",
+        "Découvrez les documentations publiques, les notes de mise en œuvre et les exercices d'infrastructure as code.",
       expandableText:
-        "Ajoutez ici de futurs depots pour des APIs backend, des experimentations de deploiement, des labs cloud ou des prototypes d'automatisation.",
+        "Les laboratoires d'infrastructure présentés ci-dessus renvoient à leurs dépôts publics. La documentation suit leur progression, les validations et les dépannages.",
       items: [
         {
           title: "Depot d'apprentissage Terraform AWS",
@@ -922,22 +1164,21 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       ],
     },
     contact: {
-      eyebrow: "Contact",
-      title: "Travaillons ensemble",
-      description:
-        "Si vous recrutez un Developpeur Web Full-Stack pour construire des applications, APIs et integrations utiles, je serai ravi d'echanger.",
-      detailCards: [
-        "Developpement web full-stack : interface, backend, base de donnees et deploiement.",
-        "Experience en integration API et automatisation de workflows operationnels.",
+      "eyebrow": "Contact",
+      "title": "Échangeons sur vos besoins en infrastructure TI",
+      "description": "Je suis ouvert aux opportunités juniors en support TI, systèmes, réseaux, cloud et infrastructure, ainsi qu'aux stages coop.",
+      "detailCards": [
+        "Pratique des systèmes, réseaux et de la virtualisation, renforcée par mes études actuelles.",
+        "Expérience en développement logiciel et automatisation de besoins opérationnels."
       ],
-      phoneLabel: "Telephone",
-      emailLabel: "Email",
-      linkedinLabel: "LinkedIn",
-      githubLabel: "GitHub",
-      phoneCta: "Appeler",
-      emailCta: "Envoyer un email",
-      linkedinCta: "LinkedIn",
-      githubCta: "GitHub",
+      "phoneLabel": "Téléphone",
+      "emailLabel": "Email",
+      "linkedinLabel": "LinkedIn",
+      "githubLabel": "GitHub",
+      "phoneCta": "Appeler",
+      "emailCta": "Envoyer un email",
+      "linkedinCta": "LinkedIn",
+      "githubCta": "GitHub"
     },
     footer: {
       builtWith: "Construit avec Next.js, TypeScript et une architecture App Router reutilisable.",
