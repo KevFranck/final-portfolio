@@ -225,8 +225,8 @@ export const contactLinks = {
 const portfolioContent: Record<Locale, PortfolioContent> = {
   en: {
     metadata: {
-      "title": "Kevin Owona | IT Infrastructure, Systems & Cloud",
-      "description": "Ottawa-based networking student and Azure Fundamentals certified IT professional with hands-on systems, networking, virtualization and cloud labs, plus software development experience.",
+      "title": "Kevin Owona | Systems & Network Administrator",
+      "description": "Ottawa-based IT professional with a master's degree in telecommunications, Azure Fundamentals certification, hands-on systems and network administration labs, virtualization and software delivery experience.",
       "locale": "en_CA"
     },
     ui: {
@@ -265,24 +265,24 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       { href: "#contact", label: "Contact" },
     ],
     header: {
-      summary: "IT Infrastructure, Systems & Cloud",
+      summary: "Systems & Network Administrator",
       projectsLabel: "Projects",
       contactLabel: "Let's Talk",
     },
     hero: {
-      "availability": "Open to junior IT roles, co-op and technical opportunities",
-      "headline": "IT Infrastructure, Systems & Cloud",
+      "availability": "Open to full-time IT opportunities",
+      "headline": "Systems & Network Administrator",
       "professionalLine": "Linux • Windows Server • Networking • Azure",
-      "summary": "I build and troubleshoot IT environments across Linux, Windows Server, networking and cloud. I am studying Computer Systems Technician – Networking at Algonquin College and bring practical experience delivering software and automation for real organizations.",
+      "summary": "I focus on configuring, securing and troubleshooting IT infrastructure across Linux, Windows Server, networking, virtualization and cloud. My background combines telecommunications, IT support, hands-on infrastructure labs and software delivery for real organizations.",
       "primaryCta": "View Projects",
       "secondaryCta": "Contact Me",
       "resumeAvailable": "Download Resume",
       "resumeUnavailable": "Resume on Request",
-      "quickScanPitch": "Hands-on infrastructure labs backed by a telecommunications master's degree, current networking studies and real application delivery experience.",
+      "quickScanPitch": "Hands-on infrastructure labs, a master's degree in telecommunications, Azure Fundamentals certification and real-world technical delivery.",
       "quickFacts": [
         {
-          "label": "Current studies",
-          "value": "Algonquin College — Computer Systems Technician – Networking (Co-op)"
+          "label": "Education",
+          "value": "Master’s degree in Telecommunications and Networking"
         },
         {
           "label": "Technical focus",
@@ -307,11 +307,11 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
         "Python"
       ],
       "targetRoles": [
-        "Junior Systems Administrator",
-        "Network Support Technician",
-        "IT Support Technician",
-        "Junior Cloud / Infrastructure Administrator",
-        "Co-op / Internship"
+        "Systems Administrator",
+        "Network Administrator",
+        "IT Support Specialist",
+        "Cloud Infrastructure Administrator",
+        "Infrastructure Technician"
       ],
       "pillars": [
         {
@@ -337,10 +337,10 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     about: {
       "eyebrow": "About",
       "title": "From telecommunications and software delivery to hands-on IT infrastructure.",
-      "description": "I build and troubleshoot IT environments across Linux, Windows Server, networking and cloud. I am studying Computer Systems Technician – Networking at Algonquin College and bring practical experience delivering software and automation for real organizations.",
-      "panelText": "My background includes a master's degree in telecommunications and networking, current college studies in Canada, IT support volunteering, and production application delivery. I use my homelab to practice server administration, network troubleshooting, secure remote access, virtualization and cloud integration.",
+      "description": "I focus on configuring, securing and troubleshooting IT infrastructure across Linux, Windows Server, networking, virtualization and cloud. My background combines telecommunications, IT support, hands-on infrastructure labs and software delivery for real organizations.",
+      "panelText": "My background includes a master's degree in telecommunications and networking, IT support volunteering and production application delivery. I use my homelab to practice server administration, network troubleshooting, secure remote access, virtualization and cloud integration.",
       "educationLabel": "Education",
-      "education": "Computer Systems Technician – Networking (Co-op), Algonquin College — in progress since September 2026; Master's degree in Telecommunications and Networking (2021).",
+      "education": "Master's degree in Telecommunications and Networking (2021).",
       "locationLabel": "Location"
     },
     expertise: {
@@ -595,7 +595,7 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     hiringCta: {
       "eyebrow": "Current Fit",
       "title": "Bring practical systems thinking and software delivery experience to your IT team.",
-      "description": "I am targeting junior systems, network, infrastructure, cloud and IT support roles, including co-op opportunities.",
+      "description": "I am targeting full-time systems administration, networking, infrastructure, cloud and IT support roles.",
       "primaryCta": "Start a Conversation",
       "secondaryCta": "Review Experience"
     },
@@ -603,7 +603,7 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       eyebrow: "Experience",
       title: "IT support and technical delivery experience.",
       description:
-        "Selected work and volunteer experience, alongside practical college and homelab training.",
+        "Selected professional and volunteer experience, complemented by documented hands-on infrastructure labs.",
       items: [
         {
           role: "Full-Stack Developer",
@@ -689,9 +689,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     contact: {
       "eyebrow": "Contact",
       "title": "Let's discuss your IT infrastructure needs",
-      "description": "I am open to junior IT support, systems, networking, cloud and infrastructure opportunities, including co-op positions.",
+      "description": "I am open to full-time IT support, systems administration, networking, cloud and infrastructure opportunities.",
       "detailCards": [
-        "Systems, networking and virtualization practice supported by current college studies.",
+        "Hands-on systems administration, networking, virtualization and secure remote access.",
         "Software development and automation experience for real operational needs."
       ],
       "phoneLabel": "Phone",
@@ -709,8 +709,8 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
   },
   fr: {
     metadata: {
-      "title": "Kevin Owona | Systèmes, réseaux & cloud",
-      "description": "Étudiant en réseautique à Ottawa, certifié Azure Fundamentals, avec une pratique des systèmes, réseaux, de la virtualisation et du cloud ainsi qu'une expérience en développement logiciel.",
+      "title": "Kevin Owona | Administrateur systèmes et réseaux",
+      "description": "Professionnel TI basé à Ottawa, titulaire d'un master en télécommunications, certifié Azure Fundamentals, avec une pratique de l'administration systèmes et réseaux, de la virtualisation et du développement logiciel.",
       "locale": "fr_CA"
     },
     ui: {
@@ -749,24 +749,24 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       { href: "#contact", label: "Contact" },
     ],
     header: {
-      summary: "Systèmes, réseaux & cloud",
+      summary: "Administrateur systèmes et réseaux",
       projectsLabel: "Projets",
       contactLabel: "Echanger",
     },
     hero: {
-      "availability": "Ouvert aux postes TI juniors, stages coop et opportunités techniques",
-      "headline": "Systèmes, réseaux & cloud",
+      "availability": "Disponible pour des postes TI à temps plein",
+      "headline": "Administrateur systèmes et réseaux",
       "professionalLine": "Linux • Windows Server • Réseaux • Azure",
-      "summary": "Je configure et dépanne des environnements informatiques Linux, Windows Server, réseaux et cloud. Je poursuis le programme Computer Systems Technician – Networking au Collège Algonquin et j'apporte une expérience concrète en développement logiciel et automatisation pour des organisations.",
+      "summary": "Je me concentre sur la configuration, la sécurisation et le dépannage des infrastructures TI : Linux, Windows Server, réseaux, virtualisation et cloud. Mon parcours associe les télécommunications, le support TI, des laboratoires d'infrastructure concrets et la livraison de logiciels pour des organisations.",
       "primaryCta": "Voir les projets",
       "secondaryCta": "Me contacter",
       "resumeAvailable": "Télécharger le CV",
       "resumeUnavailable": "CV disponible sur demande",
-      "quickScanPitch": "Des laboratoires d'infrastructure concrets, une maîtrise en télécommunications, des études en réseautique et une expérience de livraison applicative.",
+      "quickScanPitch": "Des laboratoires d'infrastructure concrets, un master en télécommunications, une certification Azure Fundamentals et une expérience de réalisation de projets techniques.",
       "quickFacts": [
         {
-          "label": "Études actuelles",
-          "value": "Collège Algonquin — Computer Systems Technician – Networking (Co-op)"
+          "label": "Formation",
+          "value": "Master en télécommunications et réseaux"
         },
         {
           "label": "Axes techniques",
@@ -791,11 +791,11 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
         "Python"
       ],
       "targetRoles": [
-        "Administrateur systèmes junior",
-        "Technicien réseaux",
-        "Technicien support TI",
-        "Administrateur infrastructure / cloud junior",
-        "Stage coop"
+        "Administrateur systèmes",
+        "Administrateur réseaux",
+        "Spécialiste support TI",
+        "Administrateur infrastructure cloud",
+        "Technicien infrastructure"
       ],
       "pillars": [
         {
@@ -821,10 +821,10 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     about: {
       "eyebrow": "À propos",
       "title": "Des télécommunications et du développement logiciel vers l'infrastructure TI.",
-      "description": "Je configure et dépanne des environnements informatiques Linux, Windows Server, réseaux et cloud. Je poursuis le programme Computer Systems Technician – Networking au Collège Algonquin et j'apporte une expérience concrète en développement logiciel et automatisation pour des organisations.",
-      "panelText": "Mon parcours combine un master en télécommunications et réseaux, des études collégiales au Canada, du bénévolat en support TI et la livraison d'applications en production. Mon homelab me permet de pratiquer l'administration des serveurs, le dépannage réseau, les accès distants sécurisés, la virtualisation et l'intégration cloud.",
+      "description": "Je me concentre sur la configuration, la sécurisation et le dépannage des infrastructures TI : Linux, Windows Server, réseaux, virtualisation et cloud. Mon parcours associe les télécommunications, le support TI, des laboratoires d'infrastructure concrets et la livraison de logiciels pour des organisations.",
+      "panelText": "Mon parcours combine un master en télécommunications et réseaux, du bénévolat en support TI et la livraison d'applications en production. Mon homelab me permet de pratiquer l'administration des serveurs, le dépannage réseau, les accès distants sécurisés, la virtualisation et l'intégration cloud.",
       "educationLabel": "Formation",
-      "education": "Computer Systems Technician – Networking (Co-op), Collège Algonquin — en cours depuis septembre 2026 ; Master en télécommunications et réseaux (2021).",
+      "education": "Master en télécommunications et réseaux (2021).",
       "locationLabel": "Localisation"
     },
     expertise: {
@@ -1072,7 +1072,7 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     hiringCta: {
       "eyebrow": "Positionnement actuel",
       "title": "Une approche pratique des systèmes et une expérience de livraison logicielle pour votre équipe TI.",
-      "description": "Je cible les postes juniors en systèmes, réseaux, infrastructure, cloud et support TI, ainsi que les stages coop.",
+      "description": "Je cible les postes à temps plein en administration systèmes, réseaux, infrastructure, cloud et support TI.",
       "primaryCta": "Démarrer un échange",
       "secondaryCta": "Voir l'expérience"
     },
@@ -1080,7 +1080,7 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
       eyebrow: "Experience",
       title: "Expérience en support TI et réalisation de projets techniques.",
       description:
-        "Expériences professionnelles et bénévoles, complétées par les études et les laboratoires personnels.",
+        "Expériences professionnelles et bénévoles, complétées par des laboratoires d'infrastructure documentés.",
       items: [
         {
           role: "Developpeur Full-Stack",
@@ -1166,9 +1166,9 @@ const portfolioContent: Record<Locale, PortfolioContent> = {
     contact: {
       "eyebrow": "Contact",
       "title": "Échangeons sur vos besoins en infrastructure TI",
-      "description": "Je suis ouvert aux opportunités juniors en support TI, systèmes, réseaux, cloud et infrastructure, ainsi qu'aux stages coop.",
+      "description": "Je suis ouvert aux postes à temps plein en support TI, administration systèmes, réseaux, cloud et infrastructure.",
       "detailCards": [
-        "Pratique des systèmes, réseaux et de la virtualisation, renforcée par mes études actuelles.",
+        "Pratique de l'administration systèmes, des réseaux, de la virtualisation et des accès distants sécurisés.",
         "Expérience en développement logiciel et automatisation de besoins opérationnels."
       ],
       "phoneLabel": "Téléphone",

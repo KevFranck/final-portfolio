@@ -1,4 +1,4 @@
-# Kevin Owona – IT Infrastructure, Systems & Cloud Portfolio
+# Kevin Owona – Systems & Network Administration Portfolio
 
 Live site: https://kevinowona.com/
 
@@ -6,7 +6,6 @@ Bilingual (English/French) personal portfolio built with Next.js, React, TypeScr
 
 ## Profile
 
-- Computer Systems Technician – Networking (Co-op), Algonquin College — in progress since September 2026.
 - Master's degree in Telecommunications and Networking (2021).
 - Microsoft Certified: Azure Fundamentals (AZ-900).
 - RHCSA (EX200) and AZ-104: in preparation.

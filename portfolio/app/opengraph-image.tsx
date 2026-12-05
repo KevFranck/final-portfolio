@@ -73,7 +73,7 @@ export default function OpenGraphImage() {
                 color: "#ffffff",
               }}
             >
-              IT Infrastructure, Systems & Cloud
+              Systems & Network Administrator
             </div>
             <div
               style={{
