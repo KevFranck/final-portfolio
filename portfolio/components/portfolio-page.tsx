@@ -18,6 +18,42 @@ type PortfolioPageProps = {
 
 export function PortfolioPage({ locale }: PortfolioPageProps) {
   const content = getPortfolioContent(locale);
+  const isFrench = locale === "fr";
+  const audience = isFrench ? {
+    title: "Comment puis-je vous aider ?",
+    recruiter: "Vous recrutez ?",
+    recruiterDescription: "Découvrez mes réalisations, mon expérience et mes certifications en systèmes, réseaux et cloud.",
+    recruiterAction: "Discuter d’une opportunité",
+    client: "Vous avez un projet TI ?",
+    clientDescription: "Infrastructure, support, automatisation ou applications web : échangeons sur vos besoins et les solutions possibles.",
+    clientAction: "Discuter de votre projet",
+    recruiterSubject: "Opportunité professionnelle",
+    clientSubject: "Demande de projet TI",
+    resumeSubject: "Demande de CV",
+    projectIndex: "Accéder directement à un projet",
+    resumeAction: "Demander mon CV",
+    recruiterContact: "Recrutement",
+    clientContact: "Projet ou service TI",
+    contactChoices: "Choisissez votre motif de contact",
+  } : {
+    title: "How can I help?",
+    recruiter: "Hiring IT talent?",
+    recruiterDescription: "Explore my projects, experience and certifications in systems, networking and cloud.",
+    recruiterAction: "Discuss a job opportunity",
+    client: "Planning an IT project?",
+    clientDescription: "Infrastructure, support, automation or web applications: let’s discuss your needs and possible solutions.",
+    clientAction: "Discuss your project",
+    recruiterSubject: "Job opportunity",
+    clientSubject: "IT project inquiry",
+    resumeSubject: "Resume request",
+    projectIndex: "Jump to a project",
+    resumeAction: "Request my resume",
+    recruiterContact: "Recruitment",
+    clientContact: "IT project or service",
+    contactChoices: "Choose your reason for contacting me",
+  };
+  const mailto = (subject: string) =>
+    `mailto:${contactLinks.email}?subject=${encodeURIComponent(subject)}`;
   const sameAs = [
     contactLinks.github,
     contactLinks.linkedin,
@@ -80,14 +116,14 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
         <main id="content" className="mx-auto flex w-full max-w-7xl flex-col px-5 sm:px-6 lg:px-8">
           <section
             id="top"
-            className="relative grid min-h-[calc(100vh-80px)] items-start gap-12 py-16 sm:py-20 lg:grid-cols-[minmax(0,1.18fr)_minmax(320px,0.82fr)] lg:gap-10 lg:py-28"
+            className="relative grid items-start gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1.18fr)_minmax(320px,0.82fr)] lg:gap-10 lg:py-20"
           >
             <div className="reveal-up max-w-3xl pt-4 lg:pt-10">
               <div className="inline-flex items-center gap-3 rounded-full border border-sky-400/20 bg-sky-400/[0.1] px-4 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.28em] text-sky-100">
                 {content.hero.availability}
               </div>
 
-              <h1 className="mt-8 max-w-4xl text-[2.9rem] font-semibold leading-[0.96] tracking-[-0.055em] text-white sm:text-[4.1rem] lg:text-[5.35rem]">
+              <h1 className="mt-6 max-w-4xl text-[clamp(2.25rem,5.5vw,4.6rem)] font-semibold leading-[1.06] tracking-[-0.045em] text-white [overflow-wrap:anywhere]">
                 {content.hero.headline}
               </h1>
 
@@ -108,13 +144,12 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
                   {content.hero.secondaryCta}
                 </LinkButton>
                 <LinkButton
-                  href={hasResume ? contactLinks.resume : "#"}
+                  href={hasResume ? contactLinks.resume : hasEmail ? mailto(audience.resumeSubject) : "#contact"}
                   variant="ghost"
-                  disabled={!hasResume}
                 >
                   {hasResume
                     ? content.hero.resumeAvailable
-                    : content.hero.resumeUnavailable}
+                    : hasEmail ? audience.resumeAction : content.hero.resumeUnavailable}
                 </LinkButton>
               </div>
 
@@ -182,11 +217,10 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
                 </div>
 
                 <div className="mt-6 grid gap-4 sm:grid-cols-2">
-                  {content.hero.pillars.map((pillar, index) => (
+                  {content.hero.pillars.map((pillar) => (
                     <article
                       key={pillar.title}
-                      className="subtle-hover rounded-2xl border border-white/[0.08] bg-slate-950/[0.6] p-5 motion-safe:animate-[float-card_9s_ease-in-out_infinite]"
-                      style={{ animationDelay: `${index * 0.9}s` }}
+                      className="subtle-hover rounded-2xl border border-white/[0.08] bg-slate-950/[0.6] p-5"
                     >
                       <p className="text-sm font-semibold text-white">{pillar.title}</p>
                       <p className="mt-3 text-sm leading-6 text-slate-300">
@@ -215,6 +249,22 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
                   </article>
                 </div>
               </div>
+            </div>
+          </section>
+
+          <section aria-labelledby="audience-heading" className="border-t border-white/[0.08] py-10 sm:py-14">
+            <h2 id="audience-heading" className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">{audience.title}</h2>
+            <div className="mt-6 grid gap-4 md:grid-cols-2">
+              {[
+                { title: audience.recruiter, description: audience.recruiterDescription, action: audience.recruiterAction, href: "#recruitment-contact" },
+                { title: audience.client, description: audience.clientDescription, action: audience.clientAction, href: "#client-contact" },
+              ].map((item) => (
+                <article key={item.href} className="premium-panel flex flex-col items-start rounded-[1.7rem] p-6">
+                  <h3 className="text-xl font-semibold text-white">{item.title}</h3>
+                  <p className="mt-3 grow text-sm leading-7 text-slate-300">{item.description}</p>
+                  <LinkButton href={item.href} variant="secondary" className="mt-5">{item.action}</LinkButton>
+                </article>
+              ))}
             </div>
           </section>
 
@@ -290,7 +340,18 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
               </div>
             </div>
 
-            <div className="mt-12 grid gap-7">
+            <nav aria-label={audience.projectIndex} className="mt-8">
+              <h3 className="text-sm font-semibold text-slate-200">{audience.projectIndex}</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {content.projects.items.map((project, index) => (
+                  <a key={project.title} href={`#project-${index + 1}`} className="inline-flex min-h-11 items-center rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-sm text-slate-200 hover:border-sky-300/40 hover:text-white">
+                    {project.title}
+                  </a>
+                ))}
+              </div>
+            </nav>
+
+            <div className="mt-8 grid gap-7">
               {content.projects.items.map((project, index) => (
                 <ProjectCard
                   key={project.title}
@@ -571,6 +632,21 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
               </div>
             </div>
 
+            <div className="mt-6 rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-5 sm:p-6">
+              <h3 className="text-lg font-semibold text-white">{audience.contactChoices}</h3>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                <div id="recruitment-contact" className="scroll-mt-36 rounded-xl border border-white/10 p-4">
+                  <h4 className="font-semibold text-white">{audience.recruiterContact}</h4>
+                  <p className="mt-2 text-sm leading-6 text-slate-300">{audience.recruiterDescription}</p>
+                  <LinkButton href={hasEmail ? mailto(audience.recruiterSubject) : "#contact"} className="mt-4">{audience.recruiterAction}</LinkButton>
+                </div>
+                <div id="client-contact" className="scroll-mt-36 rounded-xl border border-white/10 p-4">
+                  <h4 className="font-semibold text-white">{audience.clientContact}</h4>
+                  <p className="mt-2 text-sm leading-6 text-slate-300">{audience.clientDescription}</p>
+                  <LinkButton href={hasEmail ? mailto(audience.clientSubject) : "#contact"} variant="secondary" className="mt-4">{audience.clientAction}</LinkButton>
+                </div>
+              </div>
+            </div>
             <div className="mt-6 text-sm leading-7 text-slate-400">
               {content.ui.placeholderNotice}
             </div>

@@ -24,7 +24,7 @@ export function ProjectCard({
   signalLabel,
 }: ProjectCardProps) {
   return (
-    <article className="group relative overflow-hidden rounded-[2rem] border border-white/[0.08] bg-[linear-gradient(180deg,rgba(255,255,255,0.05),rgba(15,23,42,0.52))] p-6 shadow-[0_18px_60px_rgba(2,6,23,0.24)] transition duration-300 hover:border-sky-300/20 sm:p-7 lg:p-8">
+    <article id={`project-${index + 1}`} className="scroll-mt-36 group relative overflow-hidden rounded-[2rem] border border-white/[0.08] bg-[linear-gradient(180deg,rgba(255,255,255,0.05),rgba(15,23,42,0.52))] p-6 shadow-[0_18px_60px_rgba(2,6,23,0.24)] transition duration-300 hover:border-sky-300/20 sm:p-7 lg:p-8">
       <div className="pointer-events-none absolute inset-x-10 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(125,211,252,0.4),transparent)] opacity-70" />
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(290px,0.85fr)]">
         <div>
@@ -64,7 +64,12 @@ export function ProjectCard({
           </h3>
           <p className="mt-5 max-w-3xl text-base leading-8 text-slate-200">{project.summary}</p>
 
-          <div className="mt-7 grid gap-4 sm:grid-cols-2">
+          <div className="mt-6 rounded-[1.3rem] border border-sky-300/20 bg-sky-400/[0.06] p-4">
+            <p className="text-xs font-semibold uppercase tracking-[0.15em] text-sky-200">{deliveryOutcomeLabel}</p>
+            <p className="mt-2 text-sm leading-7 text-slate-200">{project.outcome}</p>
+          </div>
+
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
             <div className="rounded-[1.4rem] border border-white/[0.08] bg-slate-950/[0.62] p-5">
               <p className="text-[0.68rem] font-semibold uppercase tracking-[0.26em] text-slate-400">
                 {businessLensLabel}
@@ -101,12 +106,7 @@ export function ProjectCard({
             ))}
           </ul>
 
-          <div className="mt-8 rounded-[1.3rem] border border-white/[0.08] bg-white/[0.04] p-4">
-            <p className="text-[0.68rem] font-semibold uppercase tracking-[0.26em] text-slate-400">
-              {deliveryOutcomeLabel}
-            </p>
-            <p className="mt-3 text-sm leading-7 text-slate-300">{project.outcome}</p>
-          </div>
+
         </div>
       </div>
     </article>
