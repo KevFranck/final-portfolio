@@ -2,7 +2,7 @@ name: Portfolio CI
 
 on:
   push:
-    branches: [main, 'update/**']
+    branches: [main, 'update/**', 'security/**']
   pull_request:
     branches: [main]
 
@@ -25,3 +25,9 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
+      - name: Audit all dependencies
+        if: always()
+        run: npm audit --audit-level=high
+      - name: Audit production dependencies
+        if: always()
+        run: npm audit --omit=dev --audit-level=high
