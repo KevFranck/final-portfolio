@@ -32,19 +32,20 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
     "@context": "https://schema.org",
     "@type": "Person",
     name: profile.name,
-    jobTitle: content.hero.professionalLine,
+    jobTitle: content.hero.headline,
     description: content.hero.summary,
     email: hasEmail ? contactLinks.email : undefined,
     telephone: hasPhone ? contactLinks.phoneDisplay : undefined,
     sameAs,
     knowsAbout: [
-      "React",
-      "Django",
-      "FastAPI",
+      "Linux",
+      "Windows Server",
+      "Computer Networking",
+      "Proxmox VE",
+      "Microsoft Azure",
+      "PowerShell",
       "Python",
-      "PostgreSQL",
-      "REST APIs",
-      "n8n",
+      "Software Development",
     ],
   };
 
@@ -237,7 +238,7 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
                       {content.about.educationLabel}
                     </p>
                     <p className="mt-4 text-base font-semibold leading-7 text-white">
-                      {profile.education}
+                      {content.about.education}
                     </p>
                   </article>
                   <article className="rounded-[1.6rem] border border-white/[0.08] bg-slate-950/[0.7] p-5">

@@ -1,151 +1,36 @@
-# 👋 Kevin Owona – Portfolio
+# Kevin Owona – Systems & Network Administration Portfolio
 
-Welcome to my personal portfolio website.
+Live site: https://kevinowona.com/
 
-This project showcases my work, skills, and experience in:
-- Web Development
-- Cloud Computing
-- DevOps
-- Automation & AI Workflows
+Bilingual (English/French) personal portfolio built with Next.js, React, TypeScript and Tailwind CSS. The portfolio emphasizes systems administration, networking, virtualization and cloud, while preserving software development and automation experience.
 
-🌐 Live website: (add your deployed link here)
+## Profile
 
----
+- Master's degree in Telecommunications and Networking (2021).
+- Microsoft Certified: Azure Fundamentals (AZ-900).
+- RHCSA (EX200) and AZ-104: in preparation.
 
-## 🎯 About Me
+## Featured infrastructure labs (in progress)
 
-I am a Web Developer, Cloud & DevOps Enthusiast, and Automation Engineer with a strong focus on building real-world solutions.
+- [Hybrid Enterprise Infrastructure](https://github.com/KevFranck/hybrid-enterprise-infrastructure)
+- [Secure Enterprise Linux Infrastructure](https://github.com/KevFranck/secure-enterprise-linux-infrastructure)
+- [Hybrid Azure Enterprise Infrastructure](https://github.com/KevFranck/azure-hybrid-enterprise-infrastructure)
 
-I design and develop:
-- Full-stack web applications
-- Cloud-ready systems
-- Automated workflows and AI-powered solutions
+Lab documentation distinguishes completed setup from planned work. The site also preserves client and volunteer projects in application development and automation.
 
-My goal is to solve operational problems using scalable, maintainable, and efficient technologies.
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-- Next.js
-- React
-- TypeScript
-
-### Backend
-- Python
-- Django
-- FastAPI
-
-### Databases
-- PostgreSQL
-- MySQL
-- MongoDB
-
-### Cloud
-- AWS
-- Azure (Fundamentals)
-
-### DevOps
-- Terraform
-- Docker
-- Bash
-
-### Automation & AI
-- n8n
-- API integrations
-- WhatsApp automation
-- AI assistants (Vapi, conversational agents)
-
----
-
-## 📂 Featured Projects
-
-### 🔹 Bravo Jeunesse – Cohort Management Platform
-Designed and developed in Ottawa, Canada, for Mosaïque Interculturelle.
-
-A full-stack web application that digitizes and optimizes the management of a youth training program.
-
-**Key features:**
-- Participant management
-- Attendance tracking
-- Program scheduling
-- Reporting tools for administrators and trainers
-
-> Note: Private client project (no public demo available)
-
----
-
-### 🔹 ZIM Shipment Tracking Chatbot
-Designed and implemented in Ottawa, Canada, for Otus.
-
-An AI-powered WhatsApp chatbot that automates shipment tracking using the ZIM platform.
-
-**Key features:**
-- ZIM API integration (OAuth2)
-- Real-time shipment tracking
-- Modular n8n workflows
-- Error handling and validation
-- Logging with Google Sheets
-- Multilingual support (English/French)
-
-> Note: Private project
-
----
-
-### 🔹 Light Web Solutions – Website + AI Assistant
-🌐 https://www.lightwebsolutions.ca
-
-A business website with an integrated AI assistant to automate:
-- Lead qualification
-- Client communication
-- Appointment scheduling
-
----
-
-## 💻 GitHub Projects
-
-### Terraform AWS Learning
-🔗 https://github.com/KevFranck/terraform_aws_learning
-
-Hands-on practice with:
-- Infrastructure as Code
-- AWS provisioning
-- Terraform modules and configurations
-
----
-
-## 🎓 Education
-
-Master’s Degree in Telecommunications and Networking
-
----
-
-## 📜 Certifications
-
-- ✅ Microsoft Certified: Azure Fundamentals (AZ-900)  
-  Credential ID: B70F9DEDE1BE1A35  
-
-- 🚧 AWS Certified Solutions Architect – Associate  
-  (In progress – Expected May 2026)
-
-- 🚧 CompTIA Security+  
-  (In progress – Expected July 2026)
-
----
-
-## 📞 Contact
-
-📧 Email: kf.owona@gmail.com  
-📱 Phone: +1 613 316 3657  
-🔗 LinkedIn: https://www.linkedin.com/in/franc-kevin-owona-nguini-575526395  
-
----
-
-## ⚙️ Installation & Setup
-
-Clone the repository:
+## Local development
 
 ```bash
-git clone https://github.com/your-username/your-portfolio.git
-cd your-portfolio
+git clone https://github.com/KevFranck/final-portfolio.git
+cd final-portfolio/portfolio
+npm ci
+npm run dev
+```
+
+Visit http://localhost:3000. Use `npm run lint` and `npm run build` before deployment.
+
+## Deployment
+
+Hostinger hosts the Next.js application from the `main` branch, with `portfolio/` as the application directory. Review changes in a separate branch before merging to production.
+
+Content and translations: `portfolio/data/portfolio.ts`.
